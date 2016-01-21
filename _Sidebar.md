@@ -1,5 +1,5 @@
 **Intro**
-* [[Why Shelton?]]
+* [[Why Sheltron?]]
 
 **Installation**
 
